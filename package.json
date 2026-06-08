@@ -1,0 +1,16 @@
+{
+  "name": "insforge-public-clean-room",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "validate": "node scripts/validate.mjs",
+    "test": "npm run validate && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
